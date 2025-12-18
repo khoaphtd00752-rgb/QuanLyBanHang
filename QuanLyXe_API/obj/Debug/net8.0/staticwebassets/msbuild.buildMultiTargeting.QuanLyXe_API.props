@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\QuanLyXe_API.props" />
+</Project>

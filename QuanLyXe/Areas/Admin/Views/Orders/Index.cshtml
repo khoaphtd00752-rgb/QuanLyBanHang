@@ -1,0 +1,69 @@
+﻿@model IEnumerable<QuanLyDoAn_Shared.Models.Order>
+
+@{
+    ViewData["Title"] = "Đơn hàng";
+}
+
+<h1>Các đơn hàng</h1>
+
+<table class="jollibee-table td">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.User)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TotalAmount)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Status)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CreatedAt)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ModifiedAt)
+            </th>
+@*             <th>
+                @Html.DisplayNameFor(model => model.IsActive)
+            </th> *@
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.User.Id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.TotalAmount)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Status)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CreatedAt)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ModifiedAt)
+            </td>
+@*             <td>
+                @Html.DisplayFor(modelItem => item.IsActive)
+            </td> *@
+            <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-primary  no-underline">Chỉnh</a> 
+                    <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-primary  no-underline">Chi tiết</a> 
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-primary  no-underline">Xóa</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
+

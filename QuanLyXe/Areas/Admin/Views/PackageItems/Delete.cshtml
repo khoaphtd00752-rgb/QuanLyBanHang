@@ -1,0 +1,73 @@
+﻿@model QuanLyDoAn_Shared.Models.PackageItem
+
+@{
+    ViewData["Title"] = "Xóa kết nối";
+}
+
+<div class="jollibee-form-container">
+    <h1 class="jollibee-title">Xóa kết nối</h1>
+
+    <h3>Bạn có muốn xóa không?</h3>
+    <div>
+        <h4>PackageItem</h4>
+        <hr class="jollibee-hr" />
+        <dl class="row">
+            <dt class = "col-sm-4">
+                @Html.DisplayNameFor(model => model.Quantity)
+            </dt>
+            <dd class = "col-sm-8">
+                @Html.DisplayFor(model => model.Quantity)
+            </dd>
+            <dt class = "col-sm-4">
+                @Html.DisplayNameFor(model => model.IndividualDiscount)
+            </dt>
+            <dd class = "col-sm-8">
+                @Html.DisplayFor(model => model.IndividualDiscount)
+            </dd>
+            <dt class = "col-sm-4">
+                @Html.DisplayNameFor(model => model.Package)
+            </dt>
+            <dd class = "col-sm-8">
+                @Html.DisplayFor(model => model.Package.Id)
+            </dd>
+            <dt class = "col-sm-4">
+                @Html.DisplayNameFor(model => model.Item)
+            </dt>
+            <dd class = "col-sm-8">
+                @Html.DisplayFor(model => model.Item.Id)
+            </dd>
+    @*         <dt class = "col-sm-2">
+                @Html.DisplayNameFor(model => model.Id)
+            </dt>
+            <dd class = "col-sm-10">
+                @Html.DisplayFor(model => model.Id)
+            </dd> *@
+            <dt class = "col-sm-4">
+                @Html.DisplayNameFor(model => model.CreatedAt)
+            </dt>
+            <dd class = "col-sm-8">
+                @Html.DisplayFor(model => model.CreatedAt)
+            </dd>
+            <dt class = "col-sm-4">
+                @Html.DisplayNameFor(model => model.ModifiedAt)
+            </dt>
+            <dd class = "col-sm-8">
+                @Html.DisplayFor(model => model.ModifiedAt)
+            </dd>
+    @*         <dt class = "col-sm-2">
+                @Html.DisplayNameFor(model => model.IsActive)
+            </dt>
+            <dd class = "col-sm-10">
+                @Html.DisplayFor(model => model.IsActive)
+            </dd> *@
+        </dl>
+        <div class="jollibee-actions mt-3">
+            <form asp-action="Delete">
+                <input type="hidden" asp-for="PackageId" />
+                <input type="hidden" asp-for="ItemId" />
+                <input type="submit" value="Xóa" class="btn btn-jollibee" /> 
+                <a asp-action="Index" class="btn btn-outline-jollibee mt-3">Quay lại danh sách</a>
+            </form>
+        </div>
+    </div>
+</div>

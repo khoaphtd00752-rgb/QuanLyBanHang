@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "API & Web",
+    "Projects": [
+      {
+        "Path": "QuanLyXe\\QuanLyDoAn.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "QuanLyXe_API\\QuanLyDoAn_API.csproj",
+        "Action": "Start",
+        "DebugTarget": "http"
+      }
+    ]
+  }
+]

@@ -1,0 +1,235 @@
+﻿
+
+/* Tùy chỉnh chiều cao cho màn hình nhỏ */
+@media (min-width: 576px) {
+    .h-sm-100 {
+        height: 100%;
+    }
+}
+
+.nav-link {
+    font-size: 30px;
+    color: white;
+}
+
+.khoa {
+    background-color: orange;
+}
+
+/* --- Global Styles --- */
+/* Thêm Google Fonts cho font Roboto */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+/* Style chung cho toàn bộ body của trang */
+body {
+    background-color: wheat; /* Màu nền ấm Jollibee */
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Tùy chỉnh chiều cao cho màn hình nhỏ */
+@media (min-width: 576px) {
+    .h-sm-100 {
+        height: 100%;
+    }
+}
+
+/* --- Container & Card Styles --- */
+
+/* Container chung cho trang chi tiết và form */
+.jollibee-container {
+    padding: 20px;
+    max-width: 1200px; /* Tăng chiều rộng để lấp đầy khoảng trống */
+    margin: 50px auto;
+}
+
+/* Container cho form "Tạo" và "Chỉnh sửa" */
+.jollibee-form-container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    max-width: 500px;
+    margin: 50px auto;
+}
+
+/* Container cho trang "Chi tiết" */
+.jollibee-details-card {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Typography & Elements --- */
+
+/* Tùy chỉnh tiêu đề h1 trên các trang */
+h1 {
+    color: #d1131b;
+    text-align: center;
+    font-weight: 700;
+}
+
+/* Tùy chỉnh tiêu đề h4 trên trang chi tiết */
+.jollibee-details-card h4 {
+    color: #d1131b;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Tùy chỉnh thanh ngang */
+hr {
+    border-top: 1px solid rgba(209, 19, 27, 0.5);
+}
+
+/* Tùy chỉnh nhãn của form */
+.form-group .control-label {
+    font-weight: 700;
+    color: #4a4a4a;
+}
+
+/* Tùy chỉnh trường nhập liệu của form */
+.form-control {
+    border-radius: 8px;
+    border: 2px solid #ddd;
+    transition: border-color 0.3s;
+}
+
+    .form-control:focus {
+        border-color: #d1131b;
+        box-shadow: 0 0 5px rgba(209, 19, 27, 0.5);
+    }
+
+/* Tùy chỉnh nhãn trong trang chi tiết */
+.jollibee-details-card dt {
+    font-weight: 700;
+    color: #4a4a4a;
+}
+
+/* --- Button Styles --- */
+
+/* Nhóm các nút hành động trên trang chi tiết và xóa */
+.jollibee-actions {
+    text-align: center;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Nút chính (Tạo, Lưu, Chỉnh sửa) */
+.btn-jollibee {
+    background-color: #d1131b;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-weight: 700;
+    padding: 15px 25px;
+    transition: background-color 0.3s;
+    width: 420px;
+}
+
+    .btn-jollibee:hover {
+        background-color: #a00e16;
+    }
+
+/* Nút phụ (Quay lại danh sách) */
+.btn-outline-jollibee {
+    background-color: transparent;
+    color: #d1131b;
+    border: 2px solid #d1131b;
+    border-radius: 50px;
+    font-weight: 700;
+    padding: 15px 25px;
+    transition: background-color 0.3s, color 0.3s;
+    width: 420px;
+    text-align: center;
+    text-decoration: none;
+    display: block;
+}
+
+    .btn-outline-jollibee:hover {
+        background-color: #d1131b;
+        color: white;
+    }
+
+/* Style cho nút "Tạo sản phẩm" ở đầu trang danh sách */
+.jollibee-actions-top {
+    margin-bottom: 20px;
+}
+
+.btn-jollibee-outline {
+    background-color: transparent;
+    color: #d1131b;
+    border: 2px solid #d1131b;
+    border-radius: 50px;
+    font-weight: 700;
+    padding: 12px 25px;
+    transition: background-color 0.3s, color 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+    .btn-jollibee-outline:hover {
+        background-color: #d1131b;
+        color: white;
+    }
+
+/* Style cho bảng */
+.jollibee-table {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    overflow: hidden; /* Quan trọng để bo góc bảng */
+    width: 100%; /* Đảm bảo bảng lấp đầy container */
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+    .jollibee-table thead {
+        background-color: #fcebeb; /* Màu nền header nhẹ nhàng */
+        border-bottom: 2px solid #d1131b;
+    }
+
+    .jollibee-table th,
+    .jollibee-table td {
+        padding: 5px;
+        vertical-align: middle;
+        border-bottom: 1px solid black;
+    }
+
+    .jollibee-table tbody tr:hover {
+        background-color: #fffaf7; /* Hiệu ứng hover cho hàng */
+    }
+
+/* Style cho các nút hành động "Chỉnh", "Chi tiết", "Xóa" */
+.btn-action,
+.btn-action-delete {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.btn-action {
+    background-color: #f0f0f0;
+    color: #4a4a4a;
+}
+
+    .btn-action:hover {
+        background-color: #d1d1d1;
+    }
+
+.btn-action-delete {
+    background-color: #ff6347; /* Màu đỏ nổi bật cho nút xóa */
+    color: white;
+}
+
+    .btn-action-delete:hover {
+        background-color: #e5533d;
+    }
+/* Lớp để loại bỏ gạch chân của liên kết */
+.no-underline {
+    text-decoration: none !important;
+}

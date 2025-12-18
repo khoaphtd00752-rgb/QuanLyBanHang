@@ -1,0 +1,95 @@
+@model IEnumerable<QuanLyDoAn_Shared.Models.Order>
+@using System.Globalization
+
+@{
+    ViewData["Title"] = "Đơn hàng của tôi";
+}
+
+<div class="container mt-3">
+    <h2>Các đơn hàng của tôi</h2>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["Success"]
+        </div>
+    }
+
+    @if (Model.Any())
+    {
+        decimal grandTotal = 0;
+
+        @foreach (var order in Model)
+        {
+            decimal orderTotal = 0;
+
+            <div class="card mb-3">
+                <div class="card-header">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span>Đơn số @order.Id</span>
+                        <span class="badge bg-primary">
+                            Ngày đặt: @order.CreatedAt.ToString("dd/MM/yyyy HH:mm") - @order.Status
+                        </span>
+                    </div>
+                </div>
+                <div class="card-body">
+                    @if (order.OrderItems.Any())
+                    {
+                        <h5>Các sản phẩm:</h5>
+                        <ul class="list-group mb-3">
+                            @foreach (var item in order.OrderItems)
+                            {
+                                var itemTotal = item.PriceAtTime * item.Quantity;
+                                orderTotal += itemTotal;
+
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span>@item.Item.Name x @item.Quantity</span>
+                                    <span>@itemTotal.ToString("0,0.0đ", CultureInfo.InvariantCulture)</span>
+                                </li>
+                            }
+                        </ul>
+                    }
+
+                    @if (order.OrderPackages.Any())
+                    {
+                        <h5>Các gói:</h5>
+                        <ul class="list-group">
+                            @foreach (var package in order.OrderPackages)
+                            {
+                                var packageTotal = package.PriceAtTime * package.Quantity;
+                                orderTotal += packageTotal;
+
+                                <li class="list-group-item">
+                                    <div class="d-flex justify-content-between">
+                                        <span>@package.Package.Name x @package.Quantity</span>
+                                        <span>@packageTotal.ToString("0,0.0đ", CultureInfo.InvariantCulture)</span>
+                                    </div>
+                                    <ul class="list-unstyled ms-3 mt-2">
+                                        @foreach (var packageItem in package.Package.PackageItems)
+                                        {
+                                            <li>- @packageItem.Item.Name (@packageItem.Quantity mỗi gói hàng)</li>
+                                        }
+                                    </ul>
+                                </li>
+                            }
+                        </ul>
+                    }
+
+                    <div class="mt-3 text-end fw-bold">
+                        Tổng đơn: @orderTotal.ToString("0,0.0đ", CultureInfo.InvariantCulture)
+                    </div>
+                </div>
+            </div>
+
+
+        }
+
+
+    }
+    else
+    {
+        <div class="alert alert-info">
+            Bạn chưa đặt đơn hàng nào.
+        </div>
+    }
+</div>

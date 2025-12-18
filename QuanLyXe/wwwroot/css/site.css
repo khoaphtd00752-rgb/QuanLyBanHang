@@ -1,0 +1,159 @@
+﻿html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --jollibee-red: #d1121d;
+    --jollibee-yellow: #ffc400;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: wheat;
+}
+
+/* Navbar */
+.navbar {
+    background-color: orange;
+    border-bottom: 2px solid var(--jollibee-red) !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.navbar-brand img {
+    border-radius: 50%;
+    border: 2px solid var(--jollibee-yellow);
+    transition: transform 0.3s ease;
+}
+
+    .navbar-brand img:hover {
+        transform: scale(1.05);
+    }
+
+.nav-link.text-dark:hover {
+    color: var(--jollibee-red) !important;
+}
+
+/* Form tìm kiếm */
+.input-group input[type="search"] {
+    border: 1px solid #e5e7eb;
+    border-right: none;
+    border-top-left-radius: 9999px;
+    border-bottom-left-radius: 9999px;
+    transition: box-shadow 0.3s ease;
+}
+
+    .input-group input[type="search"]:focus {
+        box-shadow: 0 0 0 3px rgba(255, 196, 0, 0.5); /* jollibee-yellow with transparency */
+        border-color: var(--jollibee-yellow);
+    }
+
+.input-group .btn-outline-primary {
+    border-color: #e5e7eb;
+    color: var(--jollibee-red);
+    border-top-right-radius: 9999px;
+    border-bottom-right-radius: 9999px;
+    background-color: white;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+    .input-group .btn-outline-primary:hover {
+        background-color: var(--jollibee-red);
+        color: white;
+        border-color: var(--jollibee-red);
+    }
+
+/* Dropdown */
+.dropdown-menu {
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    padding: 0.25rem 0;
+}
+
+.dropdown-item:hover, .dropdown-item:focus {
+    background-color: var(--jollibee-red) !important;
+    color: white !important;
+}
+
+.nav-link.text-dark i {
+    color: var(--jollibee-red);
+    transition: color 0.3s ease;
+}
+
+.nav-link.text-dark:hover i {
+    color: var(--jollibee-yellow) !important;
+}
+
+.jollibee-form-container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    max-width: 500px;
+    margin: 50px auto;
+}
+
+.btn-jollibee {
+    background-color: #d1131b;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-weight: 700;
+    padding: 15px 25px;
+    transition: background-color 0.3s;
+    width: 420px;
+}
+
+    .btn-jollibee:hover {
+        background-color: #a00e16;
+    }
+
+.btn-action {
+    background-color: deepskyblue; /* Màu đỏ nổi bật cho nút xóa */
+    color: white;
+    width: 250px;
+    font-size: 25px;
+}
+
+.no-underline {
+    text-decoration: none !important;
+}
+
+.btn-action:hover {
+    background-color: #e5533d;
+}
+
+.jollibee-container {
+    padding: 20px;
+    max-width: 1200px; /* Tăng chiều rộng để lấp đầy khoảng trống */
+    margin: 50px auto;
+}
+
+
+.no-underline {
+    text-decoration: none !important;
+}
+
+
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}

@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "QuanLyDoAn", "QuanLyXe\QuanLyDoAn.csproj", "{5BA808D3-D485-403E-B1E3-0B32AC20AA59}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "QuanLyDoAn_API", "QuanLyXe_API\QuanLyDoAn_API.csproj", "{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "QuanLyDoAn_Shared", "QuanLyXe_Shared\QuanLyDoAn_Shared.csproj", "{D9C27596-4088-4C70-BCDB-3162F6D98CD9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5BA808D3-D485-403E-B1E3-0B32AC20AA59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BA808D3-D485-403E-B1E3-0B32AC20AA59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BA808D3-D485-403E-B1E3-0B32AC20AA59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5BA808D3-D485-403E-B1E3-0B32AC20AA59}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9C27596-4088-4C70-BCDB-3162F6D98CD9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9C27596-4088-4C70-BCDB-3162F6D98CD9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9C27596-4088-4C70-BCDB-3162F6D98CD9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9C27596-4088-4C70-BCDB-3162F6D98CD9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {939878C8-5AE7-4B51-A379-441203E571B6}
+	EndGlobalSection
+EndGlobal

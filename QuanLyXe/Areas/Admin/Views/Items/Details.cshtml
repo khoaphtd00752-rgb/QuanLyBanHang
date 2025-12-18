@@ -1,0 +1,64 @@
+﻿@model QuanLyDoAn_Shared.Models.Item
+
+@{
+    ViewData["Title"] = "Chi tiết sản phẩm";
+}
+
+<div class="jollibee-container">
+    <h1 class="jollibee-title">Chi tiết</h1>
+
+    <div class="jollibee-details-card">
+        <h4>Sản phẩm</h4>
+        <hr class="jollibee-hr" />
+        <dl class="row">
+            <dt class="col-sm-3">
+                @Html.DisplayNameFor(model => model.Name)
+            </dt>
+            <dd class="col-sm-9">
+                @Html.DisplayFor(model => model.Name)
+            </dd>
+            <dt class="col-sm-3">
+                @Html.DisplayNameFor(model => model.Description)
+            </dt>
+            <dd class="col-sm-9">
+                @Html.DisplayFor(model => model.Description)
+            </dd>
+            <dt class="col-sm-3">
+                @Html.DisplayNameFor(model => model.BasePrice)
+            </dt>
+            <dd class="col-sm-9">
+                @Html.DisplayFor(model => model.BasePrice)
+            </dd>
+            <dt class="col-sm-3">
+                @Html.DisplayNameFor(model => model.ImageUrl)
+            </dt>
+            <dd class="col-sm-9">
+                @Html.DisplayFor(model => model.ImageUrl)
+            </dd>
+            <dt class="col-sm-3">
+                @Html.DisplayNameFor(model => model.CreatedAt)
+            </dt>
+            <dd class="col-sm-9">
+                @Html.DisplayFor(model => model.CreatedAt)
+            </dd>
+            <dt class="col-sm-3">
+                @Html.DisplayNameFor(model => model.ModifiedAt)
+            </dt>
+            <dd class="col-sm-9">
+                @Html.DisplayFor(model => model.ModifiedAt)
+            </dd>
+        </dl>
+		<div class="jollibee-actions">
+			<a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-jollibee">Chỉnh sửa</a>
+			<a asp-action="Index" class="btn  btn-outline-jollibee">Quay lại danh sách</a>
+		</div>
+    </div>
+
+    
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

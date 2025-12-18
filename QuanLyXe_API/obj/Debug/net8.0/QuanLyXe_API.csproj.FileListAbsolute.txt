@@ -1,0 +1,570 @@
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.csproj.AssemblyReference.cache
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\rpswa.dswa.cache.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.GeneratedMSBuildEditorConfig.editorconfig
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.AssemblyInfoInputs.cache
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.AssemblyInfo.cs
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.csproj.CoreCompileInputs.cache
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.MvcApplicationPartsAssemblyInfo.cs
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.MvcApplicationPartsAssemblyInfo.cache
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.sourcelink.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_Shared.staticwebassets.runtime.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_Shared.staticwebassets.endpoints.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\appsettings.Development.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\appsettings.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_API.staticwebassets.runtime.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_API.staticwebassets.endpoints.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_API.exe
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_API.deps.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_API.runtimeconfig.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_API.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_API.pdb
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Azure.Core.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Azure.Identity.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Humanizer.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.Authorization.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.Components.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.Components.Forms.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.Components.Web.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.JsonPatch.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.Metadata.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Build.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.Localization.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.Localization.Abstractions.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.WebEncoders.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.JSInterop.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Mono.TextTemplating.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Newtonsoft.Json.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.Common.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.Configuration.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.Frameworks.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.LibraryModel.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.Packaging.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.ProjectModel.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.Protocol.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.Versioning.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.ClientModel.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.CodeDom.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.Composition.Convention.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.Composition.Hosting.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.Composition.Runtime.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.Memory.Data.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\af\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ar\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\az\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\bg\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\cs\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\da\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\de\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\el\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\es\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\fa\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\fr\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\he\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\hr\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\hu\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\hy\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\id\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\is\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\it\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ja\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ku\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\lv\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\mt\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\nb\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\nl\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\pl\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\pt\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ro\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ru\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\sk\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\sl\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\sr\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\sv\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\tr\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\uk\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\vi\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_Shared.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_Shared.pdb
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\scopedcss\bundle\QuanLyXe_API.styles.css
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\staticwebassets.build.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\staticwebassets.development.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe.0CCACA4C.Up2Date
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\refint\QuanLyXe_API.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.pdb
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.genruntimeconfig.cache
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_API\obj\Debug\net8.0\ref\QuanLyXe_API.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\appsettings.Development.json
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_Shared.staticwebassets.runtime.json
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\appsettings.json
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_API.staticwebassets.runtime.json
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_API.exe
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_API.deps.json
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_API.runtimeconfig.json
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_API.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_API.pdb
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Azure.Core.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Azure.Identity.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Humanizer.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.Authorization.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.Components.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.Components.Forms.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.Components.Web.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.Metadata.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Build.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.Localization.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.Localization.Abstractions.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Extensions.WebEncoders.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.JSInterop.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.Common.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.ClientModel.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.CodeDom.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.Memory.Data.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_Shared.dll
+D:\src\src\QuanLyXe_API\bin\Debug\net8.0\QuanLyXe_Shared.pdb
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.csproj.AssemblyReference.cache
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.GeneratedMSBuildEditorConfig.editorconfig
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.AssemblyInfoInputs.cache
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.AssemblyInfo.cs
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.csproj.CoreCompileInputs.cache
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.MvcApplicationPartsAssemblyInfo.cs
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.MvcApplicationPartsAssemblyInfo.cache
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\staticwebassets.build.json
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\staticwebassets.development.json
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\staticwebassets\msbuild.QuanLyXe_API.Microsoft.AspNetCore.StaticWebAssets.props
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\staticwebassets\msbuild.build.QuanLyXe_API.props
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.QuanLyXe_API.props
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.QuanLyXe_API.props
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\staticwebassets.pack.json
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\scopedcss\bundle\QuanLyXe_API.styles.css
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe.0CCACA4C.Up2Date
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.dll
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\refint\QuanLyXe_API.dll
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.pdb
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanLyXe_API.genruntimeconfig.cache
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\ref\QuanLyXe_API.dll

@@ -1,0 +1,68 @@
+﻿@model QuanLyDoAn_Shared.Models.PackageItem
+
+@{
+    ViewData["Title"] = "Tạo kết nối";
+}
+
+<div class="jollibee-form-container">
+    <h1>Tạo kết nối sản phẩm gói</h1>
+
+    <h4>Kết nối</h4>
+    <hr />
+    <div class="row">
+        <div class="col-md-12">
+            <form asp-action="Create">
+                <div asp-validation-summary="All" class="text-danger"></div>
+                <div class="form-group">
+                    <label asp-for="PackageId" class="control-label"></label>
+                    <select asp-for="PackageId" class ="form-control" asp-items="ViewBag.PackageId"></select>
+                </div>
+                <div class="form-group">
+                    <label asp-for="ItemId" class="control-label"></label>
+                    <select asp-for="ItemId" class ="form-control" asp-items="ViewBag.ItemId"></select>
+                </div>
+                <div class="form-group">
+                    <label asp-for="Quantity" class="control-label"></label>
+                    <input asp-for="Quantity" class="form-control" />
+                    <span asp-validation-for="Quantity" class="text-danger"></span>
+                </div>
+                <div class="form-group">
+                    <label asp-for="IndividualDiscount" class="control-label"></label>
+                    <input asp-for="IndividualDiscount" class="form-control" />
+                    <span asp-validation-for="IndividualDiscount" class="text-danger"></span>
+                </div>
+    @*             <div class="form-group">
+                    <label asp-for="Id" class="control-label"></label>
+                    <input asp-for="Id" class="form-control" />
+                    <span asp-validation-for="Id" class="text-danger"></span>
+                </div> *@
+    @*             <div class="form-group">
+                    <label asp-for="CreatedAt" class="control-label"></label>
+                    <input asp-for="CreatedAt" class="form-control" />
+                    <span asp-validation-for="CreatedAt" class="text-danger"></span>
+                </div>
+                <div class="form-group">
+                    <label asp-for="ModifiedAt" class="control-label"></label>
+                    <input asp-for="ModifiedAt" class="form-control" />
+                    <span asp-validation-for="ModifiedAt" class="text-danger"></span>
+                </div> *@
+                <div class="form-group form-check">
+                    <label class="form-check-label">
+                        <input class="form-check-input" asp-for="IsActive" /> @Html.DisplayNameFor(model => model.IsActive)
+                    </label>
+                </div>
+                <div class="form-group">
+                    <input type="submit" value="Tạo" class="btn btn-jollibee mt-2" />
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div>
+        <a asp-action="Index" class="btn btn-outline-jollibee mt-2">Quay lại danh sách</a>
+    </div>
+</div>
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
+

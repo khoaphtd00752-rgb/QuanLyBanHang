@@ -1,0 +1,1624 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\controllers\\packagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\controllers\\packagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\quanlydoan.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\quanlydoan.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\quanlydoan_api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\quanlydoan_api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\migrations\\20251024190031_initialdb.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\migrations\\20251024190031_initialdb.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\views\\auth\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\views\\auth\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\views\\search\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\views\\search\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\views\\account\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\views\\account\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\viewmodels\\searchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\viewmodels\\searchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\views\\account\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\views\\account\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\models\\viewmodels\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\models\\viewmodels\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\shared\\_oldlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\shared\\_oldlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\packages\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\packages\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\packages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\packages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\packages\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\packages\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\packages\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\packages\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\packageitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\packageitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\packageitems\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\packageitems\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\packageitems\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\packageitems\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\packageitems\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\packageitems\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\packages\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\packages\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\items\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\items\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\items\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\items\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\orders\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\orders\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\packageitems\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\packageitems\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\items\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\items\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\orders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\orders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\items\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\items\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\models\\viewmodels\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\models\\viewmodels\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\models\\viewmodels\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\models\\viewmodels\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\models\\viewmodels\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\models\\viewmodels\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\views\\items\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\views\\items\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\controllers\\packageitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\controllers\\packageitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\areas\\admin\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\areas\\admin\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\migrations\\20251024190031_initialdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\migrations\\20251024190031_initialdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\areas\\admin\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\areas\\admin\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\areas\\admin\\controllers\\packagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\areas\\admin\\controllers\\packagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\areas\\admin\\controllers\\packageitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\areas\\admin\\controllers\\packageitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\areas\\admin\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\areas\\admin\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\areas\\admin\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\areas\\admin\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\viewmodels\\cartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\viewmodels\\cartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_api\\quanlyxe_api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{4EE72F5F-F4D1-4EC1-AAED-CDDAF87591DE}|QuanLyXe_API\\QuanLyDoAn_API.csproj|solutionrelative:quanlyxe_api\\quanlyxe_api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\examplejsinterop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\examplejsinterop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\packageitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\packageitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\package.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\package.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\orderpackage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\orderpackage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\cartpackage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\cartpackage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\viewmodels\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\viewmodels\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\viewmodels\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\viewmodels\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe_shared\\models\\viewmodels\\accountviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C27596-4088-4C70-BCDB-3162F6D98CD9}|QuanLyXe_Shared\\QuanLyDoAn_Shared.csproj|solutionrelative:quanlyxe_shared\\models\\viewmodels\\accountviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|e:\\t\u1EA3i xu\u1ED1ng\\asm_final_phamhongkhoa_td00752_net1051\\src\\quanlyxe\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{5BA808D3-D485-403E-B1E3-0B32AC20AA59}|QuanLyXe\\QuanLyDoAn.csproj|solutionrelative:quanlyxe\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:54:08.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Users\\Delete.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Users\\Delete.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Users\\Delete.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Users\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T18:57:13.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAAAwwMsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T12:40:45.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PackagesController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Controllers\\PackagesController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Controllers\\PackagesController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Controllers\\PackagesController.cs",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Controllers\\PackagesController.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAAAL8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T18:17:03.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\appsettings.json",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\appsettings.json",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\appsettings.json",
+              "RelativeToolTip": "QuanLyXe_API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-27T19:12:42.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Program.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Program.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T18:48:17.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T03:51:45.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QuanLyDoAn",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\QuanLyDoAn.csproj",
+              "RelativeDocumentMoniker": "QuanLyXe\\QuanLyDoAn.csproj",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\QuanLyDoAn.csproj",
+              "RelativeToolTip": "QuanLyXe\\QuanLyDoAn.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-28T19:09:54.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "QuanLyDoAn_API.csproj",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\QuanLyDoAn_API.csproj",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\QuanLyDoAn_API.csproj",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\QuanLyDoAn_API.csproj",
+              "RelativeToolTip": "QuanLyXe_API\\QuanLyDoAn_API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-28T18:40:25.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:55:27.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20251024190031_InitialDb.Designer.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Migrations\\20251024190031_InitialDb.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Migrations\\20251024190031_InitialDb.Designer.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Migrations\\20251024190031_InitialDb.Designer.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Migrations\\20251024190031_InitialDb.Designer.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T19:05:13.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyXe\\Program.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Program.cs",
+              "RelativeToolTip": "QuanLyXe\\Program.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T18:58:55.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Auth\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Views\\Auth\\_Layout.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Auth\\_Layout.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Views\\Auth\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T19:00:00.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T17:51:36.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T15:58:15.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:54:17.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Search\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Views\\Search\\Index.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Search\\Index.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Views\\Search\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:54:05.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:53:59.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Views\\Home\\About.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T17:28:56.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:53:45.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:54:00.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Account\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Views\\Account\\Edit.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Account\\Edit.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Views\\Account\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:55:16.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SearchViewModel.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\ViewModels\\SearchViewModel.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\ViewModels\\SearchViewModel.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\ViewModels\\SearchViewModel.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\ViewModels\\SearchViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:45:12.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Account\\Orders.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Views\\Account\\Orders.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Views\\Account\\Orders.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Views\\Account\\Orders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T17:12:20.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Models\\ViewModels\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "QuanLyXe\\Models\\ViewModels\\ErrorViewModel.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Models\\ViewModels\\ErrorViewModel.cs",
+              "RelativeToolTip": "QuanLyXe\\Models\\ViewModels\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:50:03.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SearchController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Controllers\\SearchController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe\\Controllers\\SearchController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Controllers\\SearchController.cs",
+              "RelativeToolTip": "QuanLyXe\\Controllers\\SearchController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T12:45:44.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "QuanLyXe\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T18:56:04.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe\\Controllers\\CartController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Controllers\\CartController.cs",
+              "RelativeToolTip": "QuanLyXe\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T12:45:42.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "QuanLyXe\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T03:52:06.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "QuanLyXe\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T12:45:38.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T18:58:03.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Users\\Index.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T18:57:22.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Users\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Users\\Edit.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Users\\Edit.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Users\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T18:57:41.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Users\\Details.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Users\\Details.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Users\\Details.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Users\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:47:43.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_oldLayout.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Shared\\_oldLayout.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Shared\\_oldLayout.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Shared\\_oldLayout.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Shared\\_oldLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T18:56:16.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Users\\Create.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:47:40.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T18:55:49.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Packages\\Create.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Packages\\Create.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Packages\\Create.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Packages\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T18:55:20.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Packages\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Packages\\Index.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Packages\\Index.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Packages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T18:55:32.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Packages\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Packages\\Edit.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Packages\\Edit.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Packages\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T18:55:30.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Packages\\Details.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Packages\\Details.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Packages\\Details.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Packages\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T18:55:26.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Index.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Index.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T18:55:15.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Edit.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Edit.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T18:55:13.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Details.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Details.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Details.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T18:55:10.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Delete.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Delete.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Delete.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T18:55:07.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Packages\\Delete.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Packages\\Delete.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Packages\\Delete.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Packages\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:47:32.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Orders\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Orders\\Index.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Orders\\Index.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Orders\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T18:54:59.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Items\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Items\\Edit.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Items\\Edit.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Items\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:47:07.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Items\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Items\\Index.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Items\\Index.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Items\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:47:09.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Orders\\Delete.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Orders\\Delete.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Orders\\Delete.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Orders\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:47:10.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Orders\\Details.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Orders\\Details.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Orders\\Details.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Orders\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:47:04.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Create.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Create.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Create.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\PackageItems\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:47:23.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Items\\Details.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Items\\Details.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Items\\Details.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Items\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:47:08.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Orders\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Orders\\Edit.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Orders\\Edit.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Orders\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:47:22.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Items\\Delete.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Items\\Delete.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Items\\Delete.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Items\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T18:54:31.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "UserViewModel.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Models\\ViewModels\\UserViewModel.cs",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Models\\ViewModels\\UserViewModel.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Models\\ViewModels\\UserViewModel.cs",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Models\\ViewModels\\UserViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:49:09.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "OrderViewModel.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Models\\ViewModels\\OrderViewModel.cs",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Models\\ViewModels\\OrderViewModel.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Models\\ViewModels\\OrderViewModel.cs",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Models\\ViewModels\\OrderViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:49:06.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Models\\ViewModels\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Models\\ViewModels\\ErrorViewModel.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Models\\ViewModels\\ErrorViewModel.cs",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Models\\ViewModels\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:49:02.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Items\\Create.cshtml",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Views\\Items\\Create.cshtml",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Views\\Items\\Create.cshtml",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Views\\Items\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T18:45:38.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "PackageItemsController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Controllers\\PackageItemsController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Controllers\\PackageItemsController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Controllers\\PackageItemsController.cs",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Controllers\\PackageItemsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T13:12:53.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Controllers\\OrdersController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T13:12:53.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ItemsController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Controllers\\ItemsController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe\\Areas\\Admin\\Controllers\\ItemsController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\Areas\\Admin\\Controllers\\ItemsController.cs",
+              "RelativeToolTip": "QuanLyXe\\Areas\\Admin\\Controllers\\ItemsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T13:18:26.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Services\\IAuthService.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Services\\IAuthService.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:43:31.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Services\\AuthService.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Services\\AuthService.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T03:54:03.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:43:07.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "20251024190031_InitialDb.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Migrations\\20251024190031_InitialDb.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Migrations\\20251024190031_InitialDb.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Migrations\\20251024190031_InitialDb.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Migrations\\20251024190031_InitialDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:43:20.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswAMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T19:00:08.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "SearchController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Controllers\\SearchController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Controllers\\SearchController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Controllers\\SearchController.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Controllers\\SearchController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:42:56.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:42:51.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Controllers\\CartController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Controllers\\CartController.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:42:48.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:40:46.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T12:40:17.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "PackagesController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Areas\\Admin\\Controllers\\PackagesController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Areas\\Admin\\Controllers\\PackagesController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Areas\\Admin\\Controllers\\PackagesController.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Areas\\Admin\\Controllers\\PackagesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T12:40:17.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "PackageItemsController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Areas\\Admin\\Controllers\\PackageItemsController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Areas\\Admin\\Controllers\\PackageItemsController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Areas\\Admin\\Controllers\\PackageItemsController.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Areas\\Admin\\Controllers\\PackageItemsController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwAMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T14:14:06.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Areas\\Admin\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Areas\\Admin\\Controllers\\OrdersController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Areas\\Admin\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Areas\\Admin\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T18:51:12.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ItemsController.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Areas\\Admin\\Controllers\\ItemsController.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\Areas\\Admin\\Controllers\\ItemsController.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\Areas\\Admin\\Controllers\\ItemsController.cs",
+              "RelativeToolTip": "QuanLyXe_API\\Areas\\Admin\\Controllers\\ItemsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T12:40:27.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "CartViewModel.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\ViewModels\\CartViewModel.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\ViewModels\\CartViewModel.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\ViewModels\\CartViewModel.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\ViewModels\\CartViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:44:55.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "QuanLyXe_API.http",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\QuanLyXe_API.http",
+              "RelativeDocumentMoniker": "QuanLyXe_API\\QuanLyXe_API.http",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_API\\QuanLyXe_API.http",
+              "RelativeToolTip": "QuanLyXe_API\\QuanLyXe_API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-24T18:59:10.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Order.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\Order.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\Order.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\Order.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:45:38.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "ExampleJsInterop.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\ExampleJsInterop.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\ExampleJsInterop.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\ExampleJsInterop.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\ExampleJsInterop.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:46:05.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "PackageItem.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\PackageItem.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\PackageItem.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\PackageItem.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\PackageItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:45:52.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Package.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\Package.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\Package.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\Package.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\Package.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:45:47.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "OrderPackage.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\OrderPackage.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\OrderPackage.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\OrderPackage.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\OrderPackage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:45:44.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\OrderItem.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\OrderItem.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:45:42.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "CartPackage.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\CartPackage.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\CartPackage.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\CartPackage.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\CartPackage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:45:30.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\User.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\User.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\User.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T12:30:45.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\CartItem.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\CartItem.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:45:27.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\Cart.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\Cart.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:45:23.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "UserViewModel.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\ViewModels\\UserViewModel.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\ViewModels\\UserViewModel.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\ViewModels\\UserViewModel.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\ViewModels\\UserViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:45:15.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "Item.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\Item.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\Item.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\Item.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T13:38:12.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:45:09.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:45:06.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\ViewModels\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\ViewModels\\HomeViewModel.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\ViewModels\\HomeViewModel.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\ViewModels\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:45:03.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\ViewModels\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\ViewModels\\ErrorViewModel.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\ViewModels\\ErrorViewModel.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\ViewModels\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:45:01.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "AccountViewModel.cs",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\ViewModels\\AccountViewModel.cs",
+              "RelativeDocumentMoniker": "QuanLyXe_Shared\\Models\\ViewModels\\AccountViewModel.cs",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe_Shared\\Models\\ViewModels\\AccountViewModel.cs",
+              "RelativeToolTip": "QuanLyXe_Shared\\Models\\ViewModels\\AccountViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T13:10:26.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "admin.css",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\wwwroot\\css\\admin.css",
+              "RelativeDocumentMoniker": "QuanLyXe\\wwwroot\\css\\admin.css",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\wwwroot\\css\\admin.css",
+              "RelativeToolTip": "QuanLyXe\\wwwroot\\css\\admin.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-28T16:00:37.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "site.css",
+              "DocumentMoniker": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "QuanLyXe\\wwwroot\\css\\site.css",
+              "ToolTip": "E:\\T\u1EA3i xu\u1ED1ng\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\QuanLyXe\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "QuanLyXe\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-28T16:00:03.482Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

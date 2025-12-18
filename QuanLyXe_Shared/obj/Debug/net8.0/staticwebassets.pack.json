@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\Tải xuống\\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\src\\QuanLyXe_Shared\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\QuanLyDoAn_Shared.bundle.scp.css",
+      "PackagePath": "staticwebassets\\QuanLyDoAn_Shared.bundle.scp.css"
+    },
+    {
+      "Id": "E:\\Tải xuống\\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\src\\QuanLyXe_Shared\\wwwroot\\background.png",
+      "PackagePath": "staticwebassets\\background.png"
+    },
+    {
+      "Id": "E:\\Tải xuống\\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\\ASM_Final_PhamHongKhoa_TD00752_Net1051\\src\\src\\QuanLyXe_Shared\\wwwroot\\exampleJsInterop.js",
+      "PackagePath": "staticwebassets\\exampleJsInterop.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.QuanLyDoAn_Shared.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.QuanLyDoAn_Shared.props",
+      "PackagePath": "build\\QuanLyDoAn_Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.QuanLyDoAn_Shared.props",
+      "PackagePath": "buildMultiTargeting\\QuanLyDoAn_Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.QuanLyDoAn_Shared.props",
+      "PackagePath": "buildTransitive\\QuanLyDoAn_Shared.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

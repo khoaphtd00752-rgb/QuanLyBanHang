@@ -1,0 +1,162 @@
+@using QuanLyDoAn_Shared.Models.ViewModels
+@using System.Globalization
+@model QuanLyDoAn_Shared.Models.ViewModels.CartViewModel
+@{
+    ViewData["Title"] = "Giỏ hàng";
+
+    async Task<decimal> RenderCartItem(CartItemViewModel item, bool isPackageItem = false)
+    {
+        <div class="card mb-3 @(isPackageItem ? "ms-4 border-light" : "")">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col">
+                        <h5 class="card-title @(isPackageItem ? "h6" : "")">@item.Name</h5>
+                        <p class="card-text mb-0">
+                            Giá: @item.Price.ToString("0,0.0đ", CultureInfo.InvariantCulture)
+                        </p>
+                    </div>
+                    @if (!isPackageItem)
+                    {
+                        <div class="col-auto">
+                            <form asp-controller="Cart" asp-action="UpdateQuantity" method="post" class="me-2">
+                                <input type="hidden" name="cartItemPackageId" value="@item.Id" />
+                                <input type="hidden" name="isPackage" value="false" />
+                                <div class="input-group input-group-sm">
+                                    <button type="submit" name="quantity" value="@(item.Quantity - 1)" 
+                                            class="btn btn-outline-secondary">-</button>
+                                    @*<input type="number" value="@item.Quantity" readonly*@
+                                    <input type="number" value="@(item.Quantity)" readonly
+                                           class="form-control text-center" style="width: 60px" />
+                                    <button type="submit" name="quantity" value="@(item.Quantity + 1)" 
+                                            class="btn btn-outline-secondary">+</button>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="col-auto">
+                            <strong>@item.TotalPrice.ToString("0,0.0đ", CultureInfo.InvariantCulture)</strong>
+                        </div>
+                        <div class="col-auto">
+                            <form asp-controller="Cart" asp-action="UpdateQuantity" method="post">
+                                <input type="hidden" name="cartItemPackageId" value="@item.Id" />
+                                <input type="hidden" name="isPackage" value="false" />
+                                <input type="hidden" name="quantity" value="0" />
+                                <button type="submit" class="btn btn-sm btn-outline-danger">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </form>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+        return item.TotalPrice;
+    }
+
+    async Task<decimal> RenderPackage(CartPackageViewModel package)
+    {
+        <div class="card mb-3 package-card">
+            <div class="card-header bg-light">
+                <div class="row align-items-center">
+                    <div class="col">
+                        <h5 class="mb-0">@package.Name</h5>
+                        <small class="text-muted">
+                            Giảm giá gói: @package.DiscountPercentage%
+                        </small>
+                    </div>
+                    <div class="col-auto">
+                        <form asp-controller="Cart" asp-action="UpdateQuantity" method="post" class="me-2">
+                            <input type="hidden" name="cartItemPackageId" value="@package.Id" />
+                            <input type="hidden" name="isPackage" value="true" />
+                            <div class="input-group input-group-sm">
+                                <button type="submit" name="quantity" value="@(package.Quantity - 1)" 
+                                        class="btn btn-outline-secondary">-</button>
+                                <input type="number" value="@package.Quantity" readonly 
+                                       class="form-control text-center" style="width: 60px" />
+                                <button type="submit" name="quantity" value="@(package.Quantity + 1)" 
+                                        class="btn btn-outline-secondary">+</button>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="col-auto">
+                        <strong>@package.TotalPrice.ToString("0,0.0đ", CultureInfo.InvariantCulture)</strong>
+                    </div>
+                    <div class="col-auto">
+                        <form asp-controller="Cart" asp-action="UpdateQuantity" method="post">
+                            <input type="hidden" name="cartItemPackageId" value="@package.Id" />
+                            <input type="hidden" name="isPackage" value="true" />
+                            <input type="hidden" name="quantity" value="0" />
+                            <button type="submit" class="btn btn-sm btn-outline-danger">
+                                <i class="bi bi-trash"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body bg-light">
+                @foreach (var item in package.Items)
+                {
+                    var itemViewModel = new CartItemViewModel
+                    {
+                        Name = item.Name,
+                        Price = item.Price,
+                        Quantity = item.Quantity
+                    };
+                    await RenderCartItem(itemViewModel, true);
+                }
+            </div>
+        </div>
+        return package.TotalPrice;
+    }
+}
+
+<div class="container mt-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div class="bg-primary bg-opacity-10 p-4 rounded-3 mb-4">
+            <h2 class="text-center text-primary mb-0">
+                <i class="bi bi-cart"></i> Giỏ hàng của tôi
+            </h2>
+        </div>
+        <a asp-controller="Home" asp-action="Index" class="btn btn-outline-primary">
+            Tiếp tục mua sắm
+        </a>
+    </div>
+
+    @if (!Model.Items.Any() && !Model.Packages.Any())
+    {
+        <div class="alert alert-info">
+            Giỏ của bạn đang trống. <a asp-controller="Home" asp-action="Index">Bất đầu hành trình VinFast ngay!</a>
+        </div>
+    }
+    else
+    {
+        <div class="cart-items mb-4">
+            @{
+                decimal totalPrice = 0;
+
+                foreach (var item in Model.Items)
+                {
+                    totalPrice += await RenderCartItem(item);
+                }
+
+                foreach (var package in Model.Packages)
+                {
+                    totalPrice += await RenderPackage(package);
+                }
+            }
+        </div>
+
+        <div class="card">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center">
+                    <h4 class="mb-0">Tổng cộng: @totalPrice.ToString("0,0.0đ", CultureInfo.InvariantCulture)</h4>
+                    <form asp-controller="Cart" asp-action="Checkout" method="post" class="mb-0">
+                        <button type="submit" class="btn btn-success" 
+                                onclick="return confirm('Tiến hành thanh toán?')">
+                            <i class="bi bi-cart me-2"></i>Thanh toán
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    }
+</div>

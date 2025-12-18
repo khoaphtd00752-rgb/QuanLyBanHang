@@ -1,0 +1,214 @@
+@model QuanLyDoAn_Shared.Models.ViewModels.RegisterViewModel
+@*
+@{
+    ViewData["Title"] = "Register";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h2 class="text-center">Register</h2>
+            </div>
+            <div class="card-body">
+                <form asp-action="Register" method="post">
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group mb-3">
+                                <label asp-for="Email"></label>
+                                <input asp-for="Email" class="form-control" />
+                                <span asp-validation-for="Email" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group mb-3">
+                                <label asp-for="Username"></label>
+                                <input asp-for="Username" class="form-control" />
+                                <span asp-validation-for="Username" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group mb-3">
+                                <label asp-for="Password"></label>
+                                <input asp-for="Password" class="form-control" />
+                                <span asp-validation-for="Password" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group mb-3">
+                                <label asp-for="ConfirmPassword"></label>
+                                <input asp-for="ConfirmPassword" class="form-control" />
+                                <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="form-group mb-3">
+                                <label asp-for="FirstName"></label>
+                                <input asp-for="FirstName" class="form-control" />
+                                <span asp-validation-for="FirstName" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group mb-3">
+                                <label asp-for="LastName"></label>
+                                <input asp-for="LastName" class="form-control" />
+                                <span asp-validation-for="LastName" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group mb-3">
+                                <label asp-for="PhoneNumber"></label>
+                                <input asp-for="PhoneNumber" class="form-control" />
+                                <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group mb-3">
+                                <label asp-for="Address"></label>
+                                <input asp-for="Address" class="form-control" />
+                                <span asp-validation-for="Address" class="text-danger"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group text-center">
+                        <button type="submit" class="btn btn-primary">Register</button>
+                    </div>
+                </form>
+                <div class="text-center mt-3">
+                    <p>Already have an account? <a asp-action="Login">Login here</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
+
+                    
+ *@
+@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="d-flex vh-100">
+    <!-- Left: Form -->
+    <div class="col-12 col-lg-6 d-flex justify-content-center align-items-center bg-light px-0">
+        <div class="w-100" style="max-width: 400px;">
+            <a asp-controller="Home" asp-action="Index"><img src="~/images/Logo1.jpg" height="150px" width="150px" style="object-fit: contain;" /></a>
+            <div>
+                <h2 class="mb-4 text-danger">Chào mừng trở lại!</h2>
+                <form asp-action="Register" method="post">
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-floating mb-3">
+                                <input asp-for="Email" class="form-control" placeholder="Email" />
+                                <label asp-for="Email"></label>
+                                <span asp-validation-for="Email" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-floating mb-3">
+                                <input asp-for="Username" class="form-control" placeholder="Tên người dùng" />
+                                <label asp-for="Username"></label>
+                                <span asp-validation-for="Username" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-floating mb-3">
+                                <input asp-for="Password" class="form-control" placeholder="Mật khẩu" />
+                                <label asp-for="Password"><i class="bi bi-key"></i> Mật khẩu</label>
+                                <span asp-validation-for="Password" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-floating mb-3">
+                                <input asp-for="ConfirmPassword" class="form-control" placeholder="Nhập lại mật khẩu" />
+                                <label asp-for="ConfirmPassword"><i class="bi bi-key"></i> Nhập lại mật khẩu</label>
+                                <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="form-floating mb-3">
+                                <input asp-for="FirstName" class="form-control" placeholder="Tên" />
+                                <label asp-for="FirstName"></label>
+                                <span asp-validation-for="FirstName" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-floating mb-3">
+                                <input asp-for="LastName" class="form-control" placeholder="Họ" />
+                                <label asp-for="LastName"></label>
+                                <span asp-validation-for="LastName" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-floating mb-3">
+                                <input asp-for="PhoneNumber" class="form-control" placeholder="Số điện thoại" />
+                                <label asp-for="PhoneNumber"></label>
+                                <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-floating mb-3">
+                                <input asp-for="Address" class="form-control" placeholder="Địa chỉ" />
+                                <label asp-for="Address"></label>
+                                <span asp-validation-for="Address" class="text-danger"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group text-center">
+                        <button type="submit" class="btn btn-primary">Đăng ký</button>
+                    </div>
+                </form>
+                <div class="text-center mt-3">
+                    <p>Đã là thành viên Jollibee? <a asp-action="Login">Đăng nhập tại đây!</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid px-0 w-auto" style="max-width: 50%; min-width: 0%">
+        <div class="text-center">
+            <div id="carouselBanner" class="carousel slide" data-bs-ride="carousel">
+
+                <!-- Indicators/dots -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselBanner" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#carouselBanner" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carouselBanner" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#carouselBanner" data-bs-slide-to="3"></button>
+                    <button type="button" data-bs-target="#carouselBanner" data-bs-slide-to="4"></button>
+                </div>
+
+                <!-- The slideshow/carousel -->
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="~/images/jolibi.webp" alt="Xe" class="d-flex align-items-center justify-content-center vh-100">
+                    </div>
+                    <div class="carousel-item active">
+                        <img src="~/images/jolibi1.jpg" alt="Xe" class="d-flex align-items-center justify-content-center vh-100">
+                    </div>
+                    <div class="carousel-item active">
+                        <img src="~/images/jolibi2.jpg" alt="Xe" class="d-flex align-items-center justify-content-center vh-100">
+                    </div>
+                    <div class="carousel-item active">
+                        <img src="~/images/jolibi3.jpg" alt="Xe" class="d-flex align-items-center justify-content-center vh-100">
+                    </div>
+                    <div class="carousel-item active">
+                        <img src="~/images/jolibi4.jpg" alt="Xe" class="d-flex align-items-center justify-content-center vh-100">
+                    </div>
+
+                </div>
+
+                <!-- Left and right controls/icons -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselBanner" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselBanner" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

@@ -1,0 +1,109 @@
+﻿@model IEnumerable<QuanLyDoAn_Shared.Models.User>
+@using System.Security.Claims;
+
+@{
+    ViewData["Title"] = "Người dùng";
+}
+
+<h1>Người dùng</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary no-underline">Tạo người dùng mới</a>
+</p>
+<table class="jollibee-table td">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Username)
+                @* Tên user *@
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Email)
+            </th>
+@*             <th>
+                @Html.DisplayNameFor(model => model.PasswordHash)
+            </th> *@
+            <th>
+                @Html.DisplayNameFor(model => model.FirstName)
+                @* Tên *@
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.LastName)
+                @* Họ  *@
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PhoneNumber)
+                @* Số điện thoại *@
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Address)
+                @* Địa chỉ *@
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Role)
+                @* Vai trò *@
+            </th>
+            <th>
+                @* @Html.DisplayNameFor(model => model.CreatedAt) *@
+                Được tạo từ
+            </th>
+            <th>
+                @* @Html.DisplayNameFor(model => model.ModifiedAt) *@
+                Lần cuối chỉnh sửa
+            </th>
+            <th>
+                @* @Html.DisplayNameFor(model => model.IsActive) *@
+                Được kích hoạt
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Username)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Email)
+            </td>
+@*          <td>
+                @Html.DisplayFor(modelItem => item.PasswordHash)
+            </td> *@
+            <td>
+                @Html.DisplayFor(modelItem => item.FirstName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.LastName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PhoneNumber)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Address)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Role)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CreatedAt)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ModifiedAt)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsActive)
+            </td>
+            <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-primary  no-underline">Chỉnh</a> |
+                    <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-primary  no-underline">Chi tiết</a>
+                @if (User.FindFirst(ClaimTypes.NameIdentifier)?.Value != item.Id.ToString())
+                {
+                    <span> | </span>
+                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-primary  no-underline">Xóa</a>
+                }
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

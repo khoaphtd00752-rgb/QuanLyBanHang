@@ -1,0 +1,56 @@
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyXe_Shared.staticwebassets.runtime.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyXe_Shared.staticwebassets.endpoints.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyXe_Shared.deps.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyXe_Shared.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyXe_Shared.pdb
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyXe_Shared.csproj.AssemblyReference.cache
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\rpswa.dswa.cache.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyXe_Shared.GeneratedMSBuildEditorConfig.editorconfig
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyXe_Shared.AssemblyInfoInputs.cache
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyXe_Shared.AssemblyInfo.cs
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyXe_Shared.csproj.CoreCompileInputs.cache
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyXe_Shared.sourcelink.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\rjimswa.dswa.cache.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\scopedcss\Component1.razor.rz.scp.css
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\scopedcss\bundle\QuanLyXe_Shared.styles.css
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\scopedcss\projectbundle\QuanLyXe_Shared.bundle.scp.css
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets.build.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets.development.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.QuanLyXe_Shared.Microsoft.AspNetCore.StaticWebAssets.props
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.QuanLyXe_Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.build.QuanLyXe_Shared.props
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.QuanLyXe_Shared.props
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.QuanLyXe_Shared.props
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets.pack.json
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyXe_Shared.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\refint\QuanLyXe_Shared.dll
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyXe_Shared.pdb
+F:\School Projects\FPT Polytechnic\2025_K22_SD20251_NET1051__Lap_Trinh_C#5\Assignments\QuanLyXe\src\QuanLyXe_Shared\obj\Debug\net8.0\ref\QuanLyXe_Shared.dll
+D:\src\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyXe_Shared.staticwebassets.runtime.json
+D:\src\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyXe_Shared.deps.json
+D:\src\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyXe_Shared.dll
+D:\src\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyXe_Shared.pdb
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyXe_Shared.csproj.AssemblyReference.cache
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyXe_Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyXe_Shared.AssemblyInfoInputs.cache
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyXe_Shared.AssemblyInfo.cs
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyXe_Shared.csproj.CoreCompileInputs.cache
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets.build.json
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets.development.json
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.QuanLyXe_Shared.Microsoft.AspNetCore.StaticWebAssets.props
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.build.QuanLyXe_Shared.props
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.QuanLyXe_Shared.props
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.QuanLyXe_Shared.props
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets.pack.json
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\scopedcss\Component1.razor.rz.scp.css
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\scopedcss\bundle\QuanLyXe_Shared.styles.css
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\scopedcss\projectbundle\QuanLyXe_Shared.bundle.scp.css
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyXe_Shared.dll
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\refint\QuanLyXe_Shared.dll
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyXe_Shared.pdb
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\ref\QuanLyXe_Shared.dll

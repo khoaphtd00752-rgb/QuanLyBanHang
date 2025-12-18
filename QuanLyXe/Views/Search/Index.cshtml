@@ -1,0 +1,102 @@
+@using System.Globalization
+@model QuanLyDoAn_Shared.Models.ViewModels.SearchViewModel
+
+@{
+    ViewData["Title"] = "Tìm kiếm";
+}
+
+<div class="container mt-5">
+    <div class="row mb-4">
+        <div class="col-md-8 mx-auto">
+            <form asp-action="Index" method="get" class="d-flex">
+                <input asp-for="Query" class="form-control me-2" placeholder="Search for products or packages..." />
+                <button type="submit" class="btn btn-primary">Search</button>
+            </form>
+        </div>
+    </div>
+
+    @if (!string.IsNullOrEmpty(Model.Query))
+    {
+        <div class="row">
+            @if (!Model.Items.Any() && !Model.Packages.Any())
+            {
+                <div class="col-12 text-center">
+                    <p class="lead">Không tìm thấy kết quả cho "@Model.Query"</p>
+                </div>
+            }
+            else
+            {
+                if (Model.Items.Any())
+                {
+                    <div class="col-12">
+                        <h2>Các sản phẩm</h2>
+                        <div class="row">
+                            @foreach (var item in Model.Items)
+                            {
+                                <div class="col-md-4 mb-4">
+                                    <div class="card h-100">
+                                        @if (!string.IsNullOrEmpty(item.ImageUrl))
+                                        {
+                                            <img src="@item.ImageUrl" class="card-img-top" alt="@item.Name">
+                                        }
+                                        <div class="card-body">
+                                            <h5 class="card-title">@item.Name</h5>
+                                            <p class="card-text">@item.Description</p>
+                                            <p class="card-text"><strong>Giá: </strong>@item.BasePrice.ToString("0,0.0đ", CultureInfo.InvariantCulture)</p>
+                                            <form asp-controller="Cart" asp-action="Add" method="post">
+                                                <input type="hidden" name="itemId" value="@item.Id" />
+                                                <input type="hidden" name="isPackage" value="false" />
+                                                <button type="submit" class="btn btn-primary w-100">
+                                                    Thêm vào giỏ
+                                                </button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                }
+
+                if (Model.Packages.Any())
+                {
+                    <div class="col-12">
+                        <h2>Các gói</h2>
+                        <div class="row">
+                            @foreach (var package in Model.Packages)
+                            {
+                                <div class="col-md-6 mb-4">
+                                    <div class="card h-100">
+                                        @* @if (!string.IsNullOrEmpty(package.ImageUrl))
+                                        {
+                                            <img src="@package.ImageUrl" class="card-img-top" alt="@package.Name">
+                                        } *@
+                                        <div class="card-body">
+                                            <h5 class="card-title">@package.Name</h5>
+                                            <p class="card-text">@package.Description</p>
+                                            <p class="card-text"><strong>Giảm giá </strong>@package.DiscountPercentage%</p>
+                                            <h6>Bao gồm:</h6>
+                                            <ul class="list-unstyled">
+                                                @foreach (var packageItem in package.PackageItems)
+                                                {
+                                                    <li>• @packageItem.Quantity x @packageItem.Item.Name</li>
+                                                }
+                                            </ul>
+                                            <form asp-controller="Cart" asp-action="Add" method="post">
+                                                <input type="hidden" name="itemId" value="@package.Id" />
+                                                <input type="hidden" name="isPackage" value="true" />
+                                                <button type="submit" class="btn btn-primary w-100">
+                                                    Thêm combo vào giỏ
+                                                </button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                }
+            }
+        </div>
+    }
+</div>

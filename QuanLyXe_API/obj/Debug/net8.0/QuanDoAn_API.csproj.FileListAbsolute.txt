@@ -1,0 +1,7 @@
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanDoAn_API.csproj.AssemblyReference.cache
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanDoAn_API.GeneratedMSBuildEditorConfig.editorconfig
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanDoAn_API.AssemblyInfoInputs.cache
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanDoAn_API.AssemblyInfo.cs
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanDoAn_API.csproj.CoreCompileInputs.cache
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanDoAn_API.MvcApplicationPartsAssemblyInfo.cs
+D:\src\src\QuanLyXe_API\obj\Debug\net8.0\QuanDoAn_API.MvcApplicationPartsAssemblyInfo.cache

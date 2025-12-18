@@ -1,0 +1,46 @@
+D:\src\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyDoAn_Shared.staticwebassets.runtime.json
+D:\src\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyDoAn_Shared.deps.json
+D:\src\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyDoAn_Shared.dll
+D:\src\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyDoAn_Shared.pdb
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyDoAn_Shared.csproj.AssemblyReference.cache
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyDoAn_Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyDoAn_Shared.AssemblyInfoInputs.cache
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyDoAn_Shared.AssemblyInfo.cs
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyDoAn_Shared.csproj.CoreCompileInputs.cache
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets.build.json
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets.development.json
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.QuanLyDoAn_Shared.Microsoft.AspNetCore.StaticWebAssets.props
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.build.QuanLyDoAn_Shared.props
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.QuanLyDoAn_Shared.props
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.QuanLyDoAn_Shared.props
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets.pack.json
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\scopedcss\Component1.razor.rz.scp.css
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\scopedcss\bundle\QuanLyDoAn_Shared.styles.css
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\scopedcss\projectbundle\QuanLyDoAn_Shared.bundle.scp.css
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyDoAn_Shared.dll
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\refint\QuanLyDoAn_Shared.dll
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyDoAn_Shared.pdb
+D:\src\src\QuanLyXe_Shared\obj\Debug\net8.0\ref\QuanLyDoAn_Shared.dll
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyDoAn_Shared.staticwebassets.runtime.json
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyDoAn_Shared.deps.json
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyDoAn_Shared.dll
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\bin\Debug\net8.0\QuanLyDoAn_Shared.pdb
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyDoAn_Shared.csproj.AssemblyReference.cache
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyDoAn_Shared.GeneratedMSBuildEditorConfig.editorconfig
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyDoAn_Shared.AssemblyInfoInputs.cache
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyDoAn_Shared.AssemblyInfo.cs
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyDoAn_Shared.csproj.CoreCompileInputs.cache
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets.build.json
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets.development.json
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.QuanLyDoAn_Shared.Microsoft.AspNetCore.StaticWebAssets.props
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.build.QuanLyDoAn_Shared.props
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.QuanLyDoAn_Shared.props
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.QuanLyDoAn_Shared.props
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\staticwebassets.pack.json
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\scopedcss\Component1.razor.rz.scp.css
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\scopedcss\bundle\QuanLyDoAn_Shared.styles.css
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\scopedcss\projectbundle\QuanLyDoAn_Shared.bundle.scp.css
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyDoAn_Shared.dll
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\refint\QuanLyDoAn_Shared.dll
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\QuanLyDoAn_Shared.pdb
+E:\Tải xuống\ASM_Final_PhamHongKhoa_TD00752_Net1051-20251120T152818Z-1-001\ASM_Final_PhamHongKhoa_TD00752_Net1051\src\src\QuanLyXe_Shared\obj\Debug\net8.0\ref\QuanLyDoAn_Shared.dll

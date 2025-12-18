@@ -1,0 +1,92 @@
+﻿@{
+    ViewData["Title"] = "About";
+}
+
+<div class="mx-auto text-center my-5" style="max-width: 880px;">
+    <!-- Thẻ iframe đã được sửa để tắt tiếng, tự động phát và lặp lại -->
+    <iframe width="100%" height="500px"
+            src="https://www.youtube.com/embed/nbWi1ev5MkU?autoplay=1&loop=1&playlist=nbWi1ev5MkU&mute=1&controls=0&showinfo=0&rel=0"
+            title="Jollibee Commercial"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+    </iframe>
+</div>
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-sm-6">
+            <h4 class="small">Giới thiệu về</h4>
+            <h1>Jollibee</h1>
+            <p>
+                Jollibee là một chuỗi nhà hàng ăn nhanh đến từ Philippines, được sở hữu bởi công ty Jollibee Foods Corporation (JFC).
+            </p>
+            <p>
+                Thương hiệu này ra đời vào năm 1978 bởi Tony Tan Caktiong.
+            </p>
+            <p>
+                Jollibee nổi bật khi kết hợp phong cách thức ăn nhanh phương Tây (gà rán, burger) với khẩu vị Philippines.
+            </p>
+            <p>
+                Món ăn nổi tiếng nhất là “Chickenjoy” – gà rán giòn bên ngoài, mềm mọng bên trong.
+            </p>
+            <p>
+                Thương hiệu đã mở rộng ra nhiều quốc gia ngoài Philippines.
+            </p>
+        </div>
+        <div class="col-sm-6 align-self-end">
+            
+            <img class="end-0" src="~/images/jolibi.webp" alt="Giới thiệu về Jollibee - hãng gà rán được ưa chuộng nhất Việt Nam">
+        </div>
+    </div>
+</div>
+
+<div class="mx-sm-5">
+
+</div>
+
+<div class="container">
+    @* <div class="container py-3">
+        @if (!string.IsNullOrEmpty(item.ImageUrl))
+        {
+            <img src="@item.ImageUrl" class="card-img-top" alt="@item.Name">
+        }
+        <div class="card-body d-flex flex-column">
+            <hr />
+            <h5 class="card-title">@item.Name</h5>
+            <div class="col-sm-3">
+                <p class="small">Dòng xe</p>
+                <p class="card-text">@item.Description.Split(",")[1] ?? "SUV"</p>
+            </div>
+            <div class="col-sm-3">
+                <p class="small">Số chỗ ngồi</p>
+                <p class="card-text">@item.Description.Split(",")[2] ?? "4 chỗ"</p>
+            </div>
+            <div class="col-sm-3">
+                <p class="small">Quảng đường lên tới</p>
+                <p class="card-text">@item.Description.Split(",")[3] ?? "400km ()"</p>
+            </div>
+            <div class="col-sm-3">
+                <p class="small">Giá</p>
+                <p class="card-text">Giá: @item.BasePrice.ToString("0,0.0đ", CultureInfo.InvariantCulture)</p>
+            </div>
+            <div class="col-sm-12 text-center">
+                @if (User.Identity.IsAuthenticated)
+                {
+                    <form asp-controller="Cart" asp-action="Add" method="post">
+                        <input type="hidden" name="itemId" value="@item.Id" />
+                        <input type="hidden" name="isPackage" value="false" />
+                        <button type="submit" class="btn btn-primary">Thêm vào giỏ</button>
+                    </form>
+                }
+                else
+                {
+                    <a asp-controller="Auth" asp-action="Login" class="btn btn-outline-primary">
+                        Hãy đăng nhập trước khi mua
+                    </a>
+                }
+
+@*                 <a asp-controller="Product" asp-action="@item.Description.Split(",")[4]" class="btn btn-outline-primary">
+                    Chi tiết
+                </a> *@
+</div>

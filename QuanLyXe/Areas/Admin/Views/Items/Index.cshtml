@@ -1,0 +1,75 @@
+﻿@model IEnumerable<QuanLyDoAn_Shared.Models.Item>
+
+@{
+    ViewData["Title"] = "Sản phẩm";
+}
+
+<h1>Các sản phẩm</h1>
+
+<p style="font-size:30px;">
+    <a asp-action="Create" class="btn btn-primary no-underline">Tạo sản phẩm</a>
+</p>
+
+    
+
+<table class="jollibee-table td">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Name)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Description)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.BasePrice)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ImageUrl)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CreatedAt)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ModifiedAt)
+            </th>
+@*             <th>
+                @Html.DisplayNameFor(model => model.IsActive)
+            </th> *@
+            <th></th>
+        </tr>
+    </thead>
+    
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Name)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Description)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.BasePrice)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ImageUrl)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CreatedAt)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ModifiedAt)
+            </td>
+@*             <td>
+                @Html.DisplayFor(modelItem => item.IsActive)
+            </td> *@
+            <td >
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-primary  no-underline">Chỉnh</a>
+                    <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-primary  no-underline">Chi tiết</a>
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-primary  no-underline">Xóa</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
